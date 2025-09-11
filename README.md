@@ -1,0 +1,2 @@
+Play Granny Unblocked online for free  on https://freezoneplay.com/granny-unblocked-game/ 
+and experience one of the scariest and most thrilling horror escape games ever created. Trapped inside Granny’s dark and creepy house, your mission is simple: survive five nights, escape her watchful eyes, and solve puzzles to unlock your freedom. Whether you’re at home, at school, or sneaking in a quick session during break time, Granny Unblocked lets you enjoy the full horror adventure directly in your browser—no download, no installation, just pure adrenaline.
